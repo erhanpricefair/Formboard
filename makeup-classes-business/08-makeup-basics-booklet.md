@@ -224,6 +224,27 @@ Follow the steps in order — each one is designed to make the next step easier 
 
 ---
 
+## Bonus: Soft Glam Eyes (for evenings & special occasions)
+
+**When to use it:** You don't remove your day makeup to go out — you build on it. Reach for this when you want more than the everyday look but don't need a full glam transformation: date nights, dinners, parties, events, or whenever you'll be photographed. It takes the same eye look from earlier and adds definition, without starting over.
+
+**The steps:**
+
+1. **Deepen the outer corner.** Take your transition/crease shade (or a slightly deeper shade) further out toward the tail of the brow and slightly upward — not down toward the cheek. Use a small, fluffy brush and build it up in thin layers.
+2. **Add shimmer to the centre of the lid.** Press a shimmer or metallic shade onto the centre of the lid with a flat brush or your fingertip. Press, don't sweep — sweeping just moves it around and makes it patchy.
+3. **Smudge the lower lash line.** Take a little of the same deep shade from step 1 along the lower lash line, smudging it softly with a small brush so it connects with the outer corner. This is what gives the eye depth without looking harsh.
+4. **Define the lash line.** Tightline more heavily along the upper lash line (apply liner right at the base of the lashes), or add a soft smudged liner line instead of a crisp one. Add a second coat of mascara, or introduce strip/cluster lashes if you're comfortable with them — these take practice, so don't feel you need them for your first try.
+5. **Lift the inner corner.** A touch of light, shimmery highlight in the inner corner opens the eye back up and balances the extra depth you've just added on the outer side.
+6. **Sharpen the rest of the face to match.** A little more bronzer in the hollow of the cheeks and a stronger highlight on the cheekbone keeps the eyes from looking out of place with the rest of the face.
+
+**Common mistakes:**
+- Pulling the outer-corner depth down toward the cheek instead of up toward the tail of the brow — this drags the eye down rather than lifting it.
+- Sweeping shimmer on instead of pressing it — always press for a smooth, foil-like finish.
+- Adding all the depth but skipping the inner-corner highlight — the eye ends up looking heavy instead of lifted.
+- Over-applying lashes or liner on a first attempt — build confidence with the smudged liner and mascara first.
+
+---
+
 ## A few general reminders
 
 - **Blend, blend, blend.** Almost every "mistake" in this booklet comes back to not blending enough. When in doubt, blend the edge one more time.
