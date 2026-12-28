@@ -11,17 +11,16 @@ Follow the steps in order — each one is designed to make the next step easier 
 
 **The order:**
 1. Primer
-2. Foundation
-3. Concealer *(covered briefly within Foundation)*
-4. Contour
-5. Blush
-6. Highlight
-7. Eyeshadow
-8. Eyeliner
-9. Eyebrows
-10. Lips
-11. Setting powder
-12. Setting spray
+2. Foundation (and concealer)
+3. Contour
+4. Blush
+5. Highlight
+6. Eyeshadow
+7. Eyeliner
+8. Eyebrows
+9. Lips
+10. Setting powder
+11. Setting spray
 
 ---
 
